@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background-color:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    padding:8px 15px;
+    border-radius:5px;
+}
+
+nav a:hover{
+    background-color:#3b82f6;
+}
+
+main{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+section{
+    background:white;
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1,h2,h3{
+    margin-bottom:15px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
+    display:block;
+    margin:auto;
+}
+
+.form-field{
+    margin-bottom:15px;
+}
+
+.form-field label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.form-field input,
+.form-field select{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background-color:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background-color:#1d4ed8;
+}
+
+.result-box{
+    margin-top:15px;
+    padding:15px;
+    background:#e0f2fe;
+    border-left:5px solid #0284c7;
+    border-radius:5px;
+}
+
+.error-message{
+    color:red;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.table-container{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,
+td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background-color:#1e3a8a;
+    color:white;
+}
+
+tr:nth-child(even){
+    background-color:#f9fafb;
+}
+
+footer{
+    background-color:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+@media (max-width:768px){
+
+    header{
+        padding:15px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    main{
+        padding:10px;
+    }
+
+    section{
+        padding:15px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    button{
+        width:100%;
+    }
+}

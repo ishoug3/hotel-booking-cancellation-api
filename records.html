@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Booking Records</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Hotel Booking Cancellation Prediction</h1>
+
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('records') }}">Records</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Booking Records</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Hotel Type</th>
+                        <th scope="col">Lead Time</th>
+                        <th scope="col">Weekday Nights</th>
+                        <th scope="col">Weekend Nights</th>
+                        <th scope="col">Previous Cancellations</th>
+                        <th scope="col">Special Requests</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for booking in bookings %}
+                    <tr>
+                        <td>{{ booking.id }}</td>
+                        <td>{{ booking.hotel }}</td>
+                        <td>{{ booking.lead_time }}</td>
+                        <td>{{ booking.stays_in_week_nights }}</td>
+                        <td>{{ booking.stays_in_weekend_nights }}</td>
+                        <td>{{ booking.previous_cancellations }}</td>
+                        <td>{{ booking.total_of_special_requests }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>
+            Hotel Booking Project Team |
+            DS432: Web Development for Data Science
+        </p>
+    </footer>
+
+</body>
+
+</html>

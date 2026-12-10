@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About - Hotel Booking Cancellation Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Hotel Booking Cancellation Prediction</h1>
+
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('records') }}">Records</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <article>
+            <h2>About the Project</h2>
+
+            <section id="problem">
+                <h3>Problem Statement</h3>
+
+                <p>
+                    Hotel booking cancellations make it difficult
+                    for hotel staff to estimate room occupancy
+                    and plan room availability.
+                </p>
+            </section>
+
+            <section id="targetUsers">
+                <h3>Target Users</h3>
+
+                <p>
+                    Hotel reservation staff and hotel managers
+                    responsible for bookings and room availability.
+                </p>
+            </section>
+
+            <section id="objective">
+                <h3>Project Objective</h3>
+
+                <p>
+                     To build a web application that uses booking
+        details to predict whether a hotel booking
+        will be canceled, with server-side validation
+        and persistent database storage.
+                </p>
+            </section>
+
+            <section id="inputs">
+                <h3>Inputs Used by the Prototype</h3>
+
+                <ul>
+                    <li>
+                        <strong>Hotel Type:</strong>
+                        City Hotel or Resort Hotel.
+                    </li>
+
+                    <li>
+                        <strong>Days Between Booking and Arrival:</strong>
+                        The number of days between making
+                        the booking and the arrival date.
+                    </li>
+
+                    <li>
+                        <strong>Weekday Nights:</strong>
+                        The number of weekday nights booked.
+                    </li>
+
+                    <li>
+                        <strong>Weekend Nights:</strong>
+                        The number of weekend nights booked.
+                    </li>
+
+                    <li>
+                        <strong>Previous Cancellations:</strong>
+                        The number of bookings previously
+                        canceled by the customer.
+                    </li>
+
+                    <li>
+                        <strong>Special Requests:</strong>
+                        The number of special requests
+                        recorded for the booking.
+                    </li>
+                </ul>
+            </section>
+
+            <section id="output">
+    <h3>Expected Output</h3>
+
+    <p>
+        The expected prediction indicates whether
+        the booking is likely to be canceled:
+    </p>
+
+    <ul>
+        <li>Expected to Be Canceled (1).</li>
+        <li>Not Expected to Be Canceled (0).</li>
+    </ul>
+
+    <p>
+        The machine learning model has not yet been integrated.
+    </p>
+</section>
+
+            <section id="currentDevelopment">
+    <h3>Current Development</h3>
+
+    <ul>
+        <li>
+            <strong>Flask:</strong>
+            Receives booking details and validates
+            them on the server.
+        </li>
+
+        <li>
+            <strong>Persistent Database Storage:</strong>
+            Stores valid booking details in a SQLite
+            database for later review.
+        </li>
+    </ul>
+</section>
+
+<section id="futureDevelopment">
+    <h3>Future Development</h3>
+
+    <ul>
+        <li>
+            <strong>Machine Learning Model:</strong>
+            Train and integrate a model using the hotel
+            bookings dataset to predict cancellation.
+        </li>
+    </ul>
+</section>
+
+        </article>
+
+        <section id="groupMembers">
+            <h2>Group Members and University IDs</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Member Name</th>
+                            <th scope="col">University ID</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>[Fatimah Mohammed Almnhali ]</td>
+                            <td>[4453349]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[Rama Nafee Altarjami]</td>
+                            <td>[4452811]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[Nouf Salamah Alrehaili]</td>
+                            <td>[4455979]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[Reham Abdullah Alhujaili]</td>
+                            <td>[4455676]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[Razan Talal Aljuhani]</td>
+                            <td>[4453220]</td>
+                        </tr>
+
+                        <tr>
+                            <td>[Shoug Yousef Alrehaili ]</td>
+                            <td>[4452471]</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="teamContribution">
+            <h2>Team Contribution</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Member Name</th>
+                            <th scope="col">Contribution</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>[Fatimah Mohammed Almnhali ]</td>
+                            <td>
+                                HTML development for Home and About,
+                                booking form, image, sample records,
+                                and README preparation.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>[Rama Nafee Altarjami]</td>
+                            <td>
+                                HTML development for Home and About,
+                                booking form, image, sample records,
+                                and README preparation.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>[Nouf salamah alrehaili]</td>
+                            <td>
+                                Designed and styled the website using CSS, 
+                                implemented responsive design, added hover effects, 
+                                and tested the user interface.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>[Reham Abdullah Alhujaili]</td>
+                            <td>
+                               Developed the script.js file, validated user inputs, generated simulated prediction results,
+                                and updated the page dynamically using JavaScript.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>[Razan Talal Aljuhani]</td>
+                            <td>
+                                Reviewed the project image and database-ready records, validated both HTML pages using W3C Validator, 
+                                tested website navigation, and prepared the README documentation.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>[Shoug Yousef Alrehaili ]</td>
+                            <td>
+                                Reviewed CSS styling, implemented responsive design, validated JavaScript, tested simulated predictions,
+                                and handled errors.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Hotel Booking Project Team |
+            DS432: Web Development for Data Science
+        </p>
+    </footer>
+
+</body>
+
+</html>

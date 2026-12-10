@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Hotel Booking Cancellation Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hotel Booking Cancellation Prediction</h1>
+
+        <p>
+            Assess potential cancellations to support
+            hotel reservation planning.
+        </p>
+
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('about') }}">About</a>
+            <a href="{{ url_for('records') }}">Records</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="introduction">
+            <h2>Booking Cancellation Assessment</h2>
+
+            <p>
+                Enter booking details to assess whether
+                a reservation is expected to be canceled.
+                Valid booking details are stored in a database
+                and can be viewed on the Records page.
+            </p>
+
+            <figure>
+                <img
+                    src="{{ url_for('static', filename='images/hotel-booking.png') }}"
+                    alt="Hotel booking assessment showing possible cancellation and non-cancellation outcomes"
+                >
+            </figure>
+        </section>
+
+        <section id="booking">
+            <h2>Enter Booking Details</h2>
+
+            <form id="bookingForm" method="POST" action="{{ url_for('save') }}" novalidate>
+
+                <div class="form-field">
+                    <label for="hotel">Hotel Type</label>
+
+                    <select id="hotel" name="hotel" required>
+                        <option value="">Select a hotel type</option>
+                        <option value="City Hotel">City Hotel</option>
+                        <option value="Resort Hotel">Resort Hotel</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="leadTime">
+                        Days Between Booking and Arrival
+                    </label>
+
+                    <input
+                        type="number"
+                        id="leadTime"
+                        name="lead_time"
+                        min="0"
+                        step="1"
+                        placeholder="e.g., 30"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="weekNights">Weekday Nights</label>
+
+                    <input
+                        type="number"
+                        id="weekNights"
+                        name="stays_in_week_nights"
+                        min="0"
+                        step="1"
+                        placeholder="e.g., 3"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="weekendNights">Weekend Nights</label>
+
+                    <input
+                        type="number"
+                        id="weekendNights"
+                        name="stays_in_weekend_nights"
+                        min="0"
+                        step="1"
+                        placeholder="e.g., 2"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="previousCancellations">
+                        Number of Previous Cancellations
+                    </label>
+
+                    <input
+                        type="number"
+                        id="previousCancellations"
+                        name="previous_cancellations"
+                        min="0"
+                        step="1"
+                        placeholder="e.g., 0"
+                        required
+                    >
+                </div>
+
+                <div class="form-field">
+                    <label for="specialRequests">
+                        Number of Special Requests
+                    </label>
+
+                    <input
+                        type="number"
+                        id="specialRequests"
+                        name="total_of_special_requests"
+                        min="0"
+                        step="1"
+                        placeholder="e.g., 1"
+                        required
+                    >
+                </div>
+
+                <p id="errorMessage" class="error-message">{{ error | default('') }}</p>
+
+                {% if success %}
+                    <p style="color: green;">{{ success }}</p>
+                {% endif %}
+
+                <button type="submit" id="predictBtn">
+                    Predict Cancellation
+                </button>
+
+            </form>
+
+            <h3>Simulated Result</h3>
+
+            <div id="result" class="result-box">
+                Your result will appear here.
+            </div>
+
+            <p>
+                This result is simulated and is not generated
+                by a trained machine learning model.
+            </p>
+        </section>
+
+        <section id="howItWorks">
+            <h2>How It Works</h2>
+
+            <ol>
+                <li>Enter the booking details.</li>
+
+                <li>
+                    Select Predict Cancellation.
+                    Correct any missing or invalid information.
+                </li>
+
+                <li>
+                    Valid booking details are saved in the database.
+                </li>
+
+                <li>
+                    View saved booking details on the Records page.
+                </li>
+            </ol>
+        </section>
+
+        <section id="records">
+            <h2>Booking Records</h2>
+
+            <p>
+                Booking details are stored in a persistent
+                SQLite database.
+            </p>
+
+            <p>
+                <a href="{{ url_for('records') }}">
+                    View Booking Records
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Hotel Booking Project Team |
+            DS432: Web Development for Data Science
+        </p>
+    </footer>
+
+</body>
+
+</html>

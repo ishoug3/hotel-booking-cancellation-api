@@ -56,11 +56,10 @@ This feature is designed to support persistent storage of booking information an
 5. [Razan Talal Aljuhani]– [4453220]
 6. [Shoug Yousef Alrehaili] – [4452471]
 
-## 8. Team Contributions
-
-- **Fatima Mohammed Almnhali:** Developed the HTML pages, booking form, project image integration, and sample records.
-- **Rama Nafea Altarjami:** Developed the HTML pages, booking form, project image integration, and sample records.
-- **Nouf Salamah AlRuhaili:** Designed and styled the website using CSS, implemented responsive design, and added hover effects.
-- **Reham Abdullah AlHujaili:** Developed JavaScript functionality, input validation, and simulated prediction results.
-- **Razan Talal Aljuhani:** Reviewed the project image and database-ready records, validated both HTML pages using W3C Validator, tested website navigation, and prepared the README documentation.
-- **Shoug Yousef Alrehaili:**: Responsible for reviewing responsive design, testing JavaScript validation and simulated predictions, verifying form functionality, and preparing the final submission.
+## Team Contribution
+- **Fatimah Mohammed Almnhali:** HTML development for Home and About, booking form, image, sample records, and README preparation, tested `/health` and `/predict` (200/400) endpoints and compiled `DS432HW.pdf`.
+- **Rama Nafee Altarjami:** HTML development for Home and About, booking form, image, sample records, and README preparation, reviewed template routes and sample record rendering.
+- **Nouf salamah alrehaili:** Designed and styled the website using CSS, implemented responsive design, added hover effects, and tested the user interface, verified static assets and UI flow after deployment.
+- **Reham Abdullah Alhujaili:** Developed the script.js file, validated user inputs, generated simulated prediction results, and updated the page dynamically using JavaScript, verified invalid form handling and client error states.
+- **Razan Talal Aljuhani:** Reviewed the project image and database-ready records, validated both HTML pages using W3C Validator, tested website navigation, and prepared the README documentation, managed Render cloud deployment, GitHub sync, and final ZIP packaging.
+- **Shoug Yousef Alrehaili:** Reviewed CSS styling, implemented responsive design, validated JavaScript, tested simulated predictions, and handled errors, integrated SQLAlchemy models and database persistence across restarts.
